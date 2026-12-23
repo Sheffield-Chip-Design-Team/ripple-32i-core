@@ -57,3 +57,7 @@ coral sim --exe verilator --dut opcode_decoder --waves -v
 - [FuseSoC](https://fusesoc.readthedocs.io/) — core and fileset management
 - [cocotb](https://www.cocotb.org/) — Python-based hardware verification
 - [Icarus Verilog](http://iverilog.icarus.com/) or [Verilator](https://www.veripool.org/verilator/) — simulation backend
+
+---
+
+Part of **[SHaRC](https://sheffield-chip-design-team.github.io/SHaRC/)**, the University of Sheffield's student-led chip design group.
