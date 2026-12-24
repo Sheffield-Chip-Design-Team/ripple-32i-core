@@ -1,0 +1,17 @@
+Ripple-32 RV32I core
+Copyright 2026 The SHaRC contributors
+(https://github.com/Sheffield-Chip-Design-Team/ripple-32i-core/graphs/contributors)
+
+This product includes hardware designs and software developed by SHaRC
+(Sheffield Hardware and Reconfigurable Computing), the University of
+Sheffield's student-led chip design group.
+https://sheffield-chip-design-team.github.io/SHaRC/
+
+hw/rtl/opcode_decoder.v contains elements of the decoder from TinyQV by
+Michael Bell (https://github.com/MichaelBell/tinyQV), licensed under the
+Apache License, Version 2.0. TinyQV credits parts of that decoder to FemtoRV
+by Bruno Levy et al. (https://github.com/BrunoLevy/learn-fpga).
+
+Please tell us if you use this work: https://www.linkedin.com/company/sharc-sheffield
+or https://www.instagram.com/sharc_sheffield/. This is a request, not a condition
+of the licence.
