@@ -58,6 +58,17 @@ coral sim --exe verilator --dut opcode_decoder --waves -v
 - [cocotb](https://www.cocotb.org/) — Python-based hardware verification
 - [Icarus Verilog](http://iverilog.icarus.com/) or [Verilator](https://www.veripool.org/verilator/) — simulation backend
 
+## Licence
+
+Free to use, change and share under the [Apache License 2.0](LICENSE).
+
+- **Credit us:** if you pass this work on, changed or not, keep the [LICENSE](LICENSE) and
+  [NOTICE](NOTICE) files and any copyright notices, and say which files you changed.
+- **Please tell us you have used it:** message us on
+  [LinkedIn](https://www.linkedin.com/company/sharc-sheffield) or
+  [Instagram](https://www.instagram.com/sharc_sheffield/), or
+  [open an issue](https://github.com/Sheffield-Chip-Design-Team/ripple-32i-core/issues). This is a request, not a condition of the licence.
+
 ---
 
 Part of **[SHaRC](https://sheffield-chip-design-team.github.io/SHaRC/)**, the University of Sheffield's student-led chip design group.
