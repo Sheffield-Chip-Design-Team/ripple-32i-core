@@ -56,7 +56,7 @@ coral sim --exe verilator --dut opcode_decoder --waves -v
 ## Dependencies
 - [FuseSoC](https://fusesoc.readthedocs.io/) — core and fileset management
 - [cocotb](https://www.cocotb.org/) — Python-based hardware verification
-- [Icarus Verilog](http://iverilog.icarus.com/) or [Verilator](https://www.veripool.org/verilator/) — simulation backend
+- [Icarus Verilog](https://steveicarus.github.io/iverilog/) or [Verilator](https://www.veripool.org/verilator/) — simulation backend
 
 ## Licence
 
